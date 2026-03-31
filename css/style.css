@@ -41,6 +41,7 @@ header nav a, .hero p{
 .hero {
     display: flex;
     justify-content: space-between;
+    padding: 108px 216px;
 }
 
 .hero h1 {
@@ -56,6 +57,7 @@ header nav a, .hero p{
 
 .information {
     background-color: #fff;
+    padding: 54px 216px;
 }
 
 .information h2 {
@@ -78,6 +80,7 @@ header nav a, .hero p{
 
 aside {
     background-color: #e5e7eb;
+    padding: 72px 324px;
 }
 
 blockquote {
@@ -89,7 +92,7 @@ blockquote {
 
 .cta-section {
     background-color: white;
-    padding: 64px;
+    padding: 72px 216px;
 }
 
 .call-to-action *{
@@ -103,4 +106,5 @@ footer {
     justify-content: center;
     align-items: center;
     color: #e5e7eb;
+    padding: 18px 216px;
 }
