@@ -15,15 +15,32 @@ body {
     background-color:#1F2937;
 }
 
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 108px;
+}
+
 header h1 {
     color: #f9faf8;
     font-size: 24px;
+}
+
+header nav {
+    display: flex;
+    gap: 36px;
 }
 
 header nav a, .hero p{
     color: #e5e7eb;
     font-size: 18px;
     text-decoration-line: none;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
 }
 
 .hero h1 {
@@ -78,12 +95,6 @@ blockquote {
 .call-to-action *{
     background-color: #3882f6;
     color: #fff;
-}
-
-button {
-    background-color: #3882f6;
-    color: #fff;
-    border-radius: 6px;
 }
 
 footer {
