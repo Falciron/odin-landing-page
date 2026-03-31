@@ -114,12 +114,37 @@ blockquote {
 
 .cta-section {
     background-color: white;
-    padding: 72px 216px;
+    padding: 108px 216px;
 }
 
-.call-to-action *{
+.call-to-action, .call-to-action button {
     background-color: #3882f6;
     color: #fff;
+}
+
+.call-to-action {
+    height: 160px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.call-to-action h2 {
+    margin-bottom: 4px;
+}
+
+.call-to-action p {
+    color: #e5e7eb;
+}
+
+.call-to-action button {
+    font-size: 16px;
+    font-weight: 600;
+    border: 2px solid white;
+    border-radius: 8px;
+    height: 44px;
+    width: 126px;
 }
 
 footer {
