@@ -42,6 +42,20 @@ header nav a, .hero p{
     display: flex;
     justify-content: space-between;
     padding: 108px 216px;
+    gap: 72px;
+}
+
+.hero-left {
+    flex: 1;
+}
+
+.hero-right {
+    background-color: #6f747c;
+    height: 252px;
+    width: 522px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .hero h1 {
@@ -50,9 +64,18 @@ header nav a, .hero p{
     font-weight: 900;
 }
 
+.hero-left p {
+    margin-bottom: 18px;
+}
+
 .hero button {
     background-color: #3882f6;
     color: #e5e7eb;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    height: 44px;
+    width: 126px;
 }
 
 .information {
