@@ -1,0 +1,95 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Roboto;
+    background-color:#1F2937;
+}
+
+header h1 {
+    color: #f9faf8;
+    font-size: 24px;
+}
+
+header nav a, .hero p{
+    color: #e5e7eb;
+    font-size: 18px;
+    text-decoration-line: none;
+}
+
+.hero h1 {
+    color: #f9faf8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero button {
+    background-color: #3882f6;
+    color: #e5e7eb;
+}
+
+.information {
+    background-color: #fff;
+}
+
+.information h2 {
+    color: #1f2937;
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.information figure {
+    text-align: center;
+    width: 160px;
+}
+
+.image-placeholder {
+    height: 160px;
+    width: 160px;
+    border: 2px solid #3882f6;
+    border-radius: 8px;
+}
+
+aside {
+    background-color: #e5e7eb;
+}
+
+blockquote {
+    color: #1f2937;
+    font-style:italic;
+    font-size: 36px;
+    font-weight: 300;
+}
+
+.cta-section {
+    background-color: white;
+    padding: 64px;
+}
+
+.call-to-action *{
+    background-color: #3882f6;
+    color: #fff;
+}
+
+button {
+    background-color: #3882f6;
+    color: #fff;
+    border-radius: 6px;
+}
+
+footer {
+    height: 72px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e5e7eb;
+}
