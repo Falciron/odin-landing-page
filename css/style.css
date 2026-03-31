@@ -51,8 +51,9 @@ header nav a, .hero p{
 
 .hero-right {
     background-color: #6f747c;
+    flex: 1;
     height: 252px;
-    width: 522px;
+    min-width: 516px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -73,6 +74,7 @@ header nav a, .hero p{
     color: #e5e7eb;
     font-size: 16px;
     font-weight: 600;
+    border: none;
     border-radius: 8px;
     height: 44px;
     width: 126px;
@@ -94,6 +96,8 @@ header nav a, .hero p{
 .image-set {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 36px;
 }
 
 .information figure {
@@ -102,9 +106,14 @@ header nav a, .hero p{
     font-weight: 500;
     font-size: 18px;
     width: 172px;
+    flex: 1 0 172px;
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+.information figcaption {
+    width: 172px;
 }
 
 .image-placeholder {
@@ -146,11 +155,13 @@ blockquote {
 }
 
 .call-to-action {
-    height: 160px;
+    height: 150px;
+    padding: 16px;
     border-radius: 8px;
     display: flex;
     justify-content: space-around;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .call-to-action h2 {
