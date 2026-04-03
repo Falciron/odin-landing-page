@@ -19,7 +19,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 216px;
+    margin: 18px 216px;
 }
 
 header h1 {
@@ -42,7 +42,7 @@ header nav a,
 .hero {
     display: flex;
     justify-content: space-between;
-    padding: 108px 216px;
+    margin: 108px 216px;
     gap: 72px;
     flex-wrap: wrap;
 }
@@ -197,5 +197,5 @@ footer {
     justify-content: center;
     align-items: center;
     color: #e5e7eb;
-    padding: 18px 216px;
+    margin: 18px 216px;
 }
